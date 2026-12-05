@@ -1,0 +1,1 @@
+BaseCraft is free software under the [AGPL-3.0](https://github.com/gdsolutions-dev/BaseCraft/blob/main/LICENSE) · [Downloads](https://github.com/gdsolutions-dev/BaseCraft/releases) · [Report an issue](https://github.com/gdsolutions-dev/BaseCraft/issues)
